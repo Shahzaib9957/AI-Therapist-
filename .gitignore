@@ -1,0 +1,252 @@
+# AI Therapist Project .gitignore
+
+# ==============================================================================
+# LARGE MODEL FILES (Primary cause of your error)
+# ==============================================================================
+# BERT Model Files
+bert_emotion_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.h5
+*.hdf5
+
+# Trained Model Files
+emotion_model.pkl
+mh_model.pkl
+label_encoder.pkl
+*.joblib
+*.pickle
+
+# ==============================================================================
+# PYTHON DEPENDENCIES & VIRTUAL ENVIRONMENTS
+# ==============================================================================
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.env
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==============================================================================
+# DATA FILES (Can be large)
+# ==============================================================================
+# Dataset Files
+*.csv
+*.json
+*.xlsx
+*.xls
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Keep only essential data files (uncomment if needed)
+# !mental_health_survey.csv
+# !essential_data.csv
+
+# ==============================================================================
+# JUPYTER NOTEBOOKS & LOGS
+# ==============================================================================
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+*.out
+*.err
+logs/
+
+# ==============================================================================
+# FRONTEND DEPENDENCIES (React.js)
+# ==============================================================================
+# Node.js
+ai-therapist-frontend/node_modules/
+ai-therapist-frontend/npm-debug.log*
+ai-therapist-frontend/yarn-debug.log*
+ai-therapist-frontend/yarn-error.log*
+ai-therapist-frontend/build/
+ai-therapist-frontend/dist/
+
+# ==============================================================================
+# SYSTEM & EDITOR FILES
+# ==============================================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ==============================================================================
+# CONFIGURATION & SECRETS
+# ==============================================================================
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuration Files
+config.ini
+settings.json
+secrets.json
+*.key
+*.pem
+*.crt
+
+# ==============================================================================
+# TESTING & COVERAGE
+# ==============================================================================
+# Testing
+.tox/
+.nox/
+.coverage
+.pytest_cache/
+htmlcov/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ==============================================================================
+# IMAGES & MEDIA (Optional - uncomment if you have large media files)
+# ==============================================================================
+# Images
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+# *.bmp
+# *.tiff
+# *.svg
+
+# Keep confusion matrix images (uncomment to keep these specific files)
+# !bert_confusion_matrix.png
+# !mh_confusion_matrix.png
+
+# ==============================================================================
+# TEMPORARY & CACHE FILES
+# ==============================================================================
+# Temporary Files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.tmp/
+temp/
+
+# Cache Directories
+.cache/
+cache/
+.pytest_cache/
+
+# ==============================================================================
+# HUGGING FACE CACHE (Can be very large)
+# ==============================================================================
+.cache/huggingface/
+transformers_cache/
+torch_cache/
+
+# ==============================================================================
+# DOCUMENTATION BUILD FILES
+# ==============================================================================
+# Sphinx documentation
+docs/_build/
+docs/build/
+
+# mkdocs documentation
+/site
+
+# ==============================================================================
+# DATABASE FILES
+# ==============================================================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==============================================================================
+# CUSTOM PROJECT SPECIFIC
+# ==============================================================================
+# Add any project-specific files you want to ignore
+# experiments/
+# old_versions/
+# backup/
